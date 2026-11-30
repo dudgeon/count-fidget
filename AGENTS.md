@@ -1,5 +1,71 @@
 # Instructions for agents
 
+## Q5B enclosure — 24 November 2026 (supersedes Q5A for the owner's build)
+
+The owner uses **Kailh Box Jade** switches and **standard MX keycaps**. Their rules for this enclosure:
+- **a single one-piece acrylic top**; a two-part bottom is fine;
+- a printed bezel, thicker walls and a bottom chamfer;
+- keys that sit less proud;
+- easy-to-buy fasteners into captive nuts under the case;
+- printable spacers.
+
+**Q5B** implements this in `mechanical/q5b/` (start at its README). Its generator is `scripts/build_q5b_enclosure.py` and its renders are in `scripts/render_q5b/`.
+
+Key facts (25 Nov 2026; three options pending the owner's choice; A and B come from `Q5B_VARIANT=lip|four`, C from `scripts/build_q5b_sandwich.py`):
+- **Owner's stock:** M2.5 × 20 / × 25 screws and M2.5 nuts only; 3/16 in clear acrylic. The board's two display-end holes are drilled to 7/64 in.
+- **Keycaps:** measured as a pair at 36.9 × 18.0 mm. The faceplate opening is 38.1 × 19.2 mm.
+- **Shared parts:**
+  - one 3/16 in clear faceplate, 1.0 mm over the OLED;
+  - a hidden 1.5 mm printed switch plate with integrated pegs, printed top face down.
+- **The options:**
+  - **A lip** (47 × 59): 2 × M2.5 × 20; the key-end acrylic edge sits under a printed lip; collars on top of the plate.
+  - **B four** (47 × 63.25): 4 × M2.5 × 20; the key-end pair on tray posts outside the board edge.
+  - **C sandwich** (47 × 63.25 × 23.8, `mechanical/q5b/sandwich/`): the owner's own design, and the one they are printing first. Clear 3/16 in top and back; two prints only (upper piece = plate + spacers; surround with corner standoffs, no floor); 4 × M2.5 × 25 into nuts in laser-pocketed hex recesses in the back; 2 × M2 × 10 self-tappers fix the upper piece and board to the surround. Goal: the most view of the board from above and below.
+- **Key-end board holes:** never take faceplate screws; they are about 0.2 mm from the key opening.
+- **Checks:** zero intersections and zero assembly-path collisions in all three.
+- **A and B shared parts** (below) do not apply to C: it has no separate plate, pegs or loose spacers.
+
+Physical gates:
+- plate fit (coupon);
+- keycap skirt height;
+- lip insertion and retention;
+- laser pocket depth;
+- nut pockets and spacers;
+- acrylic crazing (no anaerobic threadlocker);
+- OLED readability.
+
+Q5A stays as it was. No purchase or order is authorised.
+
+## Q5A acrylic-lid enclosure — 27 September 2026
+
+The owner has ordered the Q5 board and asked for an alternate case. It keeps the 3D-printed tray and replaces the Q5 printed front cover and rear key plate with **one flat, clear, laser-cut acrylic lid**, as small as works well. The request included DFM and high-fidelity renders plus an assembly film.
+
+**Q5A** implements this in `mechanical/q5-acrylic/` (start at its README). It has two sources:
+- the generator `scripts/build_q5_acrylic_enclosure.py`, which reuses the Q5 board reader and envelopes read-only;
+- the render pipeline `scripts/render_q5_acrylic/`.
+
+It changes nothing on the board or in the Q5 printed-lid candidate.
+
+Key facts:
+- **Body:** 45.4 × 57.4 × 16.8 mm.
+- **Lid:** 2.0 mm cast acrylic, underside at PCB top + 6.0 mm. That clears the OLED maximum by 0.3 mm and rests on the switch rims.
+- **Display:** no cutout.
+- **Key holes:** 15.2 × 12.9 mm; they capture the 15.6 × 13.96 mm rims.
+- **Fixings:** 4 × M2 × 14 self-tapping screws through 6 mm spacers.
+- **Keycaps:** 17 mm tiles.
+- **Checks:** zero intersections and zero collisions over 244 vertical assembly poses.
+
+Physical gates:
+- rim capture (cut the laser coupon first);
+- acrylic crazing at the screw holes;
+- OLED readability through the lid;
+- the 0.5 mm board clearance;
+- self-tapping thread life;
+- USB fit;
+- variant B header-pin trim.
+
+Work is on `claude/q5-acrylic-case-design-s25kxg` and draft PR #15; do not merge. No purchase or order is authorised by this work.
+
 ## Active Q5 checkpoint — 25 September 2026
 
 The user asked for all findings from the Q4 simulation review to be resolved, plus a soft power key, a battery gauge with low warning and storage cut-off, charge status, a reachable hardware reset, new key logic (**both keys: increment wins; reset only after a deliberate 2 s hold and release**), a smaller enclosure and a BOM of standard JLC inventory parts only. **Q5 implements this as a coordinated revision of Q4:**
