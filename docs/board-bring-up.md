@@ -122,7 +122,7 @@ Stage 3 has already ruled out a dead short, so this stage looks for a part that 
 
 ### Stage 6 — Flash and commission (5 min) — tests A4, A6
 
-Claude drives this stage with the `flash-clickers` skill (PR #18 until it merges), over Remote Control from a separate worktree on the Mac, and tells you each physical step as it comes. Only the flash step writes anything; every other step is read-only.
+Claude drives this stage with the `flash-clickers` skill, over Remote Control from a separate worktree on the Mac, and tells you each physical step as it comes. Only the flash step writes anything; every other step is read-only.
 
 1. **Claude** runs the skill's preflight (tools, image against the build manifest). Stops here if anything fails.
 2. **You** put the board in DFU, USB still connected:
@@ -160,10 +160,11 @@ Result handling: **PASS** → continue. **VERIFY FAILED** or download failed →
 
 ### Stage 8 — Enclosure and final checks (20–30 min) — tests G1–G4
 
-Only once you have chosen and made an enclosure. There are two:
+Only once you have chosen and made an enclosure. There are three:
 
 - **Q5 printed** ([`mechanical/q5/README.md`](../mechanical/q5/README.md)): print the tolerance coupon first (G0). Follow its assembly sequence, but skip its solder step (DS1 is already fitted) and its cell step (already done). The keys move from the sockets into the rear key plate: pull them straight out, clip them into the plate, then press the plate and switches into SW1/SW2 together. Screws: 4 × M2 × 6 (C357360).
-- **Q5A printed tray + acrylic lid** (`mechanical/q5-acrylic/README.md`, on the open PR #15 branch until it merges): the switches stay in the sockets as fitted in stage 4, and the lid drops over them. Cut the laser coupon first. Screws: 4 × M2 × 14 (the M2 × 6 are too short); stop tightening as soon as the heads seat.
+- **Q5A printed tray + acrylic lid** (`mechanical/q5-acrylic/README.md`): the switches stay in the sockets as fitted in stage 4, and the lid drops over them. Cut the laser coupon first. Screws: 4 × M2 × 14 (the M2 × 6 are too short); stop tightening as soon as the heads seat.
+- **Q5B clear sandwich** (the owner's build; [`mechanical/q5b/README.md`](../mechanical/q5b/README.md), option C): pull the switches out of the sockets, fix the upper piece to the board with 2 × M2 × 10 self-tappers, clip the switches back in through its plate, then close the case with 4 × M2.5 × 25 through both acrylic panels. Drill the board's two display-end holes to 7/64 in first.
 
 Then check and record:
 - **G2:** USB-C plug mates fully and charges (CHG) with the case closed, in both orientations, with at least two cable brands.

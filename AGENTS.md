@@ -11,7 +11,7 @@ The owner uses **Kailh Box Jade** switches and **standard MX keycaps**. Their ru
 
 **Q5B** implements this in `mechanical/q5b/` (start at its README). Its generator is `scripts/build_q5b_enclosure.py` and its renders are in `scripts/render_q5b/`.
 
-Key facts (25 Nov 2026; three options pending the owner's choice; A and B come from `Q5B_VARIANT=lip|four`, C from `scripts/build_q5b_sandwich.py`):
+Key facts (25 Nov 2026; the owner built option C; A and B come from `Q5B_VARIANT=lip|four`, C from `scripts/build_q5b_sandwich.py`):
 - **Owner's stock:** M2.5 × 20 / × 25 screws and M2.5 nuts only; 3/16 in clear acrylic. The board's two display-end holes are drilled to 7/64 in.
 - **Keycaps:** measured as a pair at 36.9 × 18.0 mm. The faceplate opening is 38.1 × 19.2 mm.
 - **Shared parts:**
@@ -64,7 +64,7 @@ Physical gates:
 - USB fit;
 - variant B header-pin trim.
 
-Work is on `claude/q5-acrylic-case-design-s25kxg` and draft PR #15; do not merge. No purchase or order is authorised by this work.
+Merged to main on 30 Nov 2026 together with Q5B (PR #19); it remains history, not the owner's build. No purchase or order is authorised by this work.
 
 ## Active Q5 checkpoint — 25 September 2026
 

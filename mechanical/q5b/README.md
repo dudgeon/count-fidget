@@ -9,7 +9,7 @@ Q5B is an enclosure for the **ordered, locked Q5 board**. It does not change the
 - **Hardware (owner's stock):** M2.5 screws in **20 and 25 mm only**, M2.5 nuts, and **3/16 in (4.76 mm)** clear acrylic. The two board holes at the display end are drilled out to **7/64 in**. They are unplated; the nearest trace is 0.4 mm outside the new hole.
 - **Switch plate:** printed, with the pegs built in.
 
-The owner has not chosen yet, so there are three options. All three share the same board stack, faceplate height and key opening. **Option C was redesigned with the owner on 25 Nov 2026** as a two-print sandwich; see its own section below. The "Shared design" and "Parts per option" sections describe A and B.
+**Option C (`sandwich/`) is the one built** (first prints, Nov 2026); A and B are kept as unbuilt alternatives. All three share the same board stack, faceplate height and key opening. **Option C was redesigned with the owner on 25 Nov 2026** as a two-print sandwich; see its own section below. The "Shared design" and "Parts per option" sections describe A and B.
 
 | | **A: lip** (`lip/`) | **B: four screws** (`four/`) | **C: clear sandwich** (`sandwich/`) |
 |---|---|---|---|
