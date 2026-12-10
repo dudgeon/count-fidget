@@ -21,6 +21,8 @@ Q5B is an enclosure for the **ordered, locked Q5 board**. It does not change the
 
 Renders: `renders/<option>-<view>.jpg`.
 
+**CNC version of C (`cnc/`, 10 Dec 2026):** the printed surround becomes one 6061 aluminium ring, machined in a single top-side setup with nothing smaller than a 1/8 in end mill. The top acrylic now sits on the ring (new full-size top plate). The back acrylic, upper piece and fasteners are unchanged. See [`cnc/README.md`](cnc/README.md).
+
 ## Shared design
 
 | Decision | Why |

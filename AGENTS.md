@@ -21,6 +21,7 @@ Key facts (25 Nov 2026; the owner built option C; A and B come from `Q5B_VARIANT
   - **A lip** (47 × 59): 2 × M2.5 × 20; the key-end acrylic edge sits under a printed lip; collars on top of the plate.
   - **B four** (47 × 63.25): 4 × M2.5 × 20; the key-end pair on tray posts outside the board edge.
   - **C sandwich** (47 × 63.25 × 23.8, `mechanical/q5b/sandwich/`): the owner's own design, and the one they are printing first. Clear 3/16 in top and back; two prints only (upper piece = plate + spacers; surround with corner standoffs, no floor); 4 × M2.5 × 25 into nuts in laser-pocketed hex recesses in the back; 2 × M2 × 10 self-tappers fix the upper piece and board to the surround. Goal: the most view of the board from above and below.
+- **C CNC** (`mechanical/q5b/cnc/`, 10 Dec 2026, `scripts/build_q5b_cnc.py`): the surround as one 6061 ring, 47 × 63.25 × 14.32. Owner's rules: one setup (no flipping), min tool 1/8 in. The top acrylic sits on the ring (new full-size top plate), and the USB slot is cut down from the ring top. The USB shelf is dropped. 2 × Ø1.6 holes are hand-tapped M2 by the owner. Not machined yet; no order authorised.
 - **Key-end board holes:** never take faceplate screws; they are about 0.2 mm from the key opening.
 - **Checks:** zero intersections and zero assembly-path collisions in all three.
 - **A and B shared parts** (below) do not apply to C: it has no separate plate, pegs or loose spacers.

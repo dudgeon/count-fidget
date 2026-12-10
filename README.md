@@ -111,6 +111,8 @@ The stack, bottom to top: feet, back acrylic, surround (with its corner standoff
 5. **Close it.** Set the top acrylic into the surround, hold the back panel underneath and drive the four **M2.5 × 25** screws. Don't over-tighten acrylic, and **don't use threadlocker** like Loctite 242/243/271: it cracks acrylic and PETG.
 6. **Finish.** Stick the feet on clear of the screw tips (the tips stand about 1.2 mm proud of the back). Press the keycaps on.
 
+**Machined aluminium version:** [`mechanical/q5b/cnc/`](mechanical/q5b/cnc/README.md) has a one-setup CNC ring to replace the printed surround (STEP and drawing ready to upload to a CNC service). It uses a new full-size top acrylic.
+
 Drawings of the agreed stack-up are in [`mechanical/q5b/sandwich/drawings/`](mechanical/q5b/sandwich/drawings/): [plan](mechanical/q5b/sandwich/drawings/C-0-plan.png), [screw section](mechanical/q5b/sandwich/drawings/C-1-section-A-screws.png), [section along the keys](mechanical/q5b/sandwich/drawings/C-2-section-B-key-lengthwise.png) and [across the keys](mechanical/q5b/sandwich/drawings/C-3-section-C-across-keys.png).
 
 ## Known unknowns
